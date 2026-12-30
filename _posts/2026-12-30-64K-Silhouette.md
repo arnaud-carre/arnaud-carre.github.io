@@ -525,3 +525,6 @@ Designing a demo is a very organic, sometimes chaotic process. You start with a 
 
 And to me, that's probably the most enjoyable part of making demos :)
 
+You can download the [Amiga executable on Pouët](https://www.pouet.net/prod.php?which=105907){:target="_blank" rel="noopener"}.
+
+Enjoy!
