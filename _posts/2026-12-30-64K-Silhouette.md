@@ -311,11 +311,16 @@ Being lazy (I hate writing clipping code), I wrote a CPU line drawing routine fo
 
 ## Drawing the dancer by hand
 
-<div style="text-align:center;"><img src="{{ '/assets/img/64k/hand_draw.png' | relative_url }}" alt="A hand drawing the outline of the dancer with a pencil" style="max-width:100%; height:auto;"></div>
-
 This was the first part I coded for the demo, mostly to test my SVG path code. At first I drew the whole silhouette on screen in one go. A bit boring. Then I thought I'd draw the line slowly on a much bigger screen and have the camera follow the tip of the line. Still a bit "mehh". But once I added a bit of elastic lag to the camera the effect looked really nice.
 
 I showed a preview to Virgill and he said "It's great, but you should try adding a hand and a pencil". I was a bit sceptical but gave it a try with a one-bitplane hand and pencil. And boy was Virgill right! It's amazing how much that little pencil added to the effect!
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <video controls preload="metadata" style="position: absolute; top:0; left:0; width:100%; height:100%;">
+    <source src="{{ '/assets/img/64k/hand_draw.mp4' | relative_url }}" type="video/mp4">
+  </video>
+</div>
+
 
 ## Particles
 
@@ -528,3 +533,5 @@ And to me, that's probably the most enjoyable part of making demos :)
 You can download the [Amiga executable on Pouët](https://www.pouet.net/prod.php?which=105907){:target="_blank" rel="noopener"}.
 
 Enjoy!
+
+Leonard / Oxygene
