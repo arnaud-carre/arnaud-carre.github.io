@@ -101,6 +101,8 @@ A few samples (mainly drums) are stored directly in the executable. Here's what 
 
 So Virgill's superb **197KiB** MOD file takes less than **8KiB** in the final executable!
 
+**Note:** Virgill did a great write up about composing his music in this [great video!](https://youtu.be/r_6qkxWHdbE){:target="_blank" rel="noopener"}
+
 ## Rotoscoping
 
 How do you get a realistic animation of a dancer on an oldskool computer? Well, how did they do it in Karateka, Prince of Persia, Another World etc.? Rotoscoping!
